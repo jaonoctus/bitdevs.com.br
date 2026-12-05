@@ -1,0 +1,13 @@
+{
+  "sao-paulo": {
+    "id": "sao-paulo",
+    "fetchedAt": "2026-12-05T15:26:02.694Z",
+    "events": [
+      {
+        "title": "Seminário Socrático 051",
+        "url": "https://saopaulobitdevs.org/2026-12-17-socratic-seminar-051",
+        "date": "2026-12-17"
+      }
+    ]
+  }
+}
