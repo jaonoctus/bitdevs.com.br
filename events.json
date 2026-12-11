@@ -1,0 +1,24 @@
+{
+  "curitiba": {
+    "id": "curitiba",
+    "fetchedAt": "2026-12-11T23:08:43.146Z",
+    "events": [
+      {
+        "title": "Seminário Socrático 021",
+        "url": "https://curitibabitdevs.org/2027-01-22-socratic-seminar-021",
+        "date": "2027-01-22"
+      }
+    ]
+  },
+  "sao-paulo": {
+    "id": "sao-paulo",
+    "fetchedAt": "2026-12-11T23:08:43.146Z",
+    "events": [
+      {
+        "title": "Seminário Socrático 051",
+        "url": "https://saopaulobitdevs.org/2026-12-17-socratic-seminar-051",
+        "date": "2026-12-17"
+      }
+    ]
+  }
+}
