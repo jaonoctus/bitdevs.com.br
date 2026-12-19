@@ -1,0 +1,720 @@
+{
+  "belo-horizonte": {
+    "id": "belo-horizonte",
+    "source": "rss",
+    "fetchedAt": "2026-12-19T11:45:32.964Z",
+    "topics": [
+      {
+        "title": "Escola de engenharia da UFMG",
+        "url": "https://www.eng.ufmg.br/portal/",
+        "date": "2026-11-25T00:00:00.000Z"
+      },
+      {
+        "title": "BIP draft: NestedMuSig2, MuSig2 recursivo para assinaturas compatíveis com BIP340",
+        "url": "https://groups.google.com/g/bitcoindev/c/eSgxP8NmEnA",
+        "date": "2026-11-25T00:00:00.000Z"
+      },
+      {
+        "title": "Aviso de segurança GHSA-6jp4-8v48-cc5v",
+        "url": "https://github.com/spesmilo/electrum/security/advisories/GHSA-6jp4-8v48-cc5v",
+        "date": "2026-11-25T00:00:00.000Z"
+      },
+      {
+        "title": "Artigo do Bitcoin News",
+        "url": "https://bitcoinnews.com/p/electrum-bitcoin-wallet-severe-rbf-exploit",
+        "date": "2026-11-25T00:00:00.000Z"
+      },
+      {
+        "title": "Carteiras devem usar endereços Taproot ou SegWit por padrão enquanto alguns serviços ainda rejeitam bc1p?",
+        "url": "https://delvingbitcoin.org/t/should-wallets-default-to-taproot-or-segwit-receive-addresses-while-some-services-still-reject-bc1p/3056",
+        "date": "2026-11-25T00:00:00.000Z"
+      },
+      {
+        "title": "Coordenação de PSBT MuSig2 via relays Nostr: invariantes de transporte para segurança dos nonces",
+        "url": "https://delvingbitcoin.org/t/psbt-musig2-coordination-over-nostr-relays-transport-invariants-for-nonce-safety-under-at-least-once-delivery/2852",
+        "date": "2026-11-25T00:00:00.000Z"
+      },
+      {
+        "title": "Binance: o ataque de US$ 6,3 bilhões começou com uma falsa entrevista de emprego",
+        "url": "https://thenextweb.com/news/binance-hack-fake-job-interview-incident-report",
+        "date": "2026-11-25T00:00:00.000Z"
+      },
+      {
+        "title": "Edital FAPESP de R$ 21 milhões para software livre e plataformas descentralizadas",
+        "url": "https://fapesp.br/18444/chamada-de-propostas-fapespmctimcomcgibr-2026-para-auxilio-a-pesquisa-regular-apr-e-projeto-tematico",
+        "date": "2026-11-25T00:00:00.000Z"
+      },
+      {
+        "title": "OpenAI e Cisco lançam o Shirudo: “escudos” com eBPF que bloqueiam exploits em sistemas Linux enquanto o patch não sai",
+        "url": "https://openai.com/index/introducing-shirudo/",
+        "date": "2026-11-25T00:00:00.000Z"
+      },
+      {
+        "title": "Justiça de São Paulo condena a BitPay a devolver 336 BTC roubados de carteira de autocustódia (Copay)",
+        "url": "https://bitnoticias.com.br/noticias/justica-de-sao-paulo-condena-bitpay-bitcoin-brasil/",
+        "date": "2026-11-25T00:00:00.000Z"
+      }
+    ]
+  },
+  "brasilia": {
+    "id": "brasilia",
+    "source": "rss",
+    "fetchedAt": "2026-12-19T11:45:32.964Z",
+    "topics": [
+      {
+        "title": "Livro - 101 Perguntas sobre Bitcoin",
+        "url": "https://bitcoin101.site/",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Proving Simplicity’s Jets with AI — Blockstream",
+        "url": "https://blog.blockstream.com/proving-simplicity-jets-with-ai",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Learning Bitcoin from the Command Line v3.0: descritores, Miniscript, Taproot e MuSig2",
+        "url": "https://learningbitcoin.blockchaincommons.com/",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Matéria sobre a busca internacional por novos desenvolvedores Bitcoin e a participação da Vinteum",
+        "url": "https://portaldobitcoin.uol.com.br/programa-internacional-busca-desenvolvedores-interessados-em-trabalhar-no-bitcoin/",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Mutation testing and IPC in Bitcoin Core: Vinteum recebe Vinicius Cestari como fellow",
+        "url": "https://www.vinteum.org/blog/mutation-testing-and-ipc-in-bitcoin-core-welcoming-vinicius-cestari-as-a-vinteum-grantee",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Transferências de cerca de US$ 30 milhões em Casascius e bitcoins antigos (P2PK) em meio ao debate quântico",
+        "url": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Declaração conjunta sobre priorização de assinaturas pós-quânticas no Bitcoin",
+        "url": "https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Design de atualização criptográfica: P2MR com folhas SHRINCS e P-521, com tripwire para desativação futura de ECC",
+        "url": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Repositório da especificação SHRINCS",
+        "url": "https://github.com/SHRINCS/shrincs-bip",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Challenge da Blockstream para reduzir assinaturas SHRINCS com autoresearch",
+        "url": "https://shrincspl.us/",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Resumo do design e diagrama",
+        "url": "https://news.bitcoin.com/featured/ten-bitcoin-developers-unveil-plan-to-retire-bitcoins-curve-design/",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Chaincode Labs: estimativas de prazo para contingência e migração pós-quântica",
+        "url": "https://chaincode.com/bitcoin-post-quantum.pdf",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Estrutura de recuperação pós-quântica para moedas antigas",
+        "url": "https://delvingbitcoin.org/t/post-quantum-recovery-framework/3099",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Laolu: secp384k1 e um esquema híbrido pós-quântico com curva maior",
+        "url": "https://groups.google.com/g/bitcoindev/c/jDDOx4V9ABo/m/5tt6zdJGCQAJ",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Jameson Lopp: por que Bitcoin não deve ossificar enquanto o mundo ao redor continua mudando",
+        "url": "https://blog.lopp.net/on-ossification/",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Tripwire: proposta BIP para ativar regras quando a ECDLP for quebrada on-chain",
+        "url": "https://groups.google.com/g/bitcoindev/c/o0fF8tYMU8c/m/-JVncT8xCQAJ",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "PWLR: resgate de moedas legadas por prova de trabalho após um eventual sunset pós-quântico",
+        "url": "https://groups.google.com/g/bitcoindev/c/a3IbLUTnxHU/m/3uk6TSKECQAJ",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Censo de BTC em outputs cujas chaves ou scripts já estão expostos on-chain (bloco 975.019)",
+        "url": "https://delvingbitcoin.org/t/how-much-btc-sits-behind-keys-or-scripts-already-on-chain-block-975-019/3088",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Prova STARK do UTXO set até o bloco 972.500, com circuitos provados em Lean",
+        "url": "https://delvingbitcoin.org/t/a-stark-proof-of-bitcoins-utxo-set-at-block-972-500-with-circuits-proven-in-lean/3070",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Pesquisa sobre linking entre endereços e IPs de nós por meio do rebroadcast da wallet do Bitcoin Core",
+        "url": "https://delvingbitcoin.org/t/exploiting-wallet-rebroadcast-to-link-addresses-to-node-ips-and-more/3123",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Bitcoin Core 31.3: correção para DoS por anúncios duplicados de transações órfãs",
+        "url": "https://bitcoincore.org/en/releases/31.3/",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Bitcoin Optech #433: divulgação e correções de segurança no Bitcoin Core",
+        "url": "https://bitcoinops.org/en/newsletters/2026/11/27/",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "BIP-360: Pay-to-Merkle-Root (P2MR)",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Agregação de assinaturas entre inputs (CISA): propostas BIPs 458–460",
+        "url": "https://bitcoinops.org/en/topics/cross-input-signature-aggregation/",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Draft BIP para forma canônica de descritores de output scripts",
+        "url": "https://groups.google.com/g/bitcoindev/c/RAgajcn-gp4",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Draft BIP 377: codificação de mensagens entre wallets e dispositivos de assinatura",
+        "url": "https://github.com/bitcoin/bips/pull/2353",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Bitcoin Optech #435",
+        "url": "https://bitcoinops.org/en/newsletters/2026/12/11/",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Eclair: desconectar em splice_init quando o canal não está quiescente",
+        "url": "https://github.com/ACINQ/eclair/pull/3438",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Eclair: manter dados de HTLC do funding anterior durante um splice",
+        "url": "https://github.com/ACINQ/eclair/pull/3444",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Eclair: validação de quantidade em invoices BOLT 12",
+        "url": "https://github.com/ACINQ/eclair/pull/3452",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Atualizações do Eclair 0.14.9 e LDK 0.2.9 corrigem falhas que poderiam expor pagamentos pendentes a roubo",
+        "url": "https://cryptoslate.com/two-bitcoin-lightning-updates-fix-flaws-that-could-put-pending-payments-at-risk-of-theft/",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "LDK v0.2.9",
+        "url": "https://github.com/lightningdevkit/rust-lightning/releases/tag/v0.2.9",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Core Lightning v26.12rc4: release candidate com canais Taproot “unjammable”",
+        "url": "https://github.com/ElementsProject/lightning/releases/tag/v26.12rc4",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "ARFL: VPN descentralizada paga com Lightning e Cashu",
+        "url": "https://insider.btcpp.dev/p/how-to-build-a-decentralized-vpn",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Identidades rotativas pós-quânticas e criptografia híbrida",
+        "url": "https://github.com/nostr-protocol/nips/pull/2566",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "NIP-81: assinaturas pós-quânticas para eventos",
+        "url": "https://github.com/nostr-protocol/nips/pull/2575",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "NIP-03: digests v2 vinculados à assinatura para evitar falsificação de pré-carimbo",
+        "url": "https://github.com/nostr-protocol/nips/pull/2569",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Carta aberta de pesquisadores de criptografia pede acesso a modelos avançados para pesquisa de segurança sob salvaguardas",
+        "url": "https://cryptography-letter.ai/",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Fireblocks PQB: formato experimental de transação com hash e coassinatura ECDSA, válido pelas regras atuais de consenso",
+        "url": "https://www.fireblocks.com/blog/post-quantum-bitcoin-pqb-launch",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Espresso PQSB: método experimental de gasto pós-quântico testado no mainnet sem soft fork",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Bitcoin Quantum Resistance Score: consulta de exposição por endereço",
+        "url": "https://www.bitgo.com/en/btc-quantum-resistance-score/",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Sparrow #2158: transação confirmada some da aba Transactions e exibe saldo incorreto",
+        "url": "https://github.com/sparrowwallet/sparrow/issues/2158",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Investigação Bitquery sobre fundos drenados de carteiras Taproot que usaram versões antigas do app Bitcoin da Ledger",
+        "url": "https://bitquery.io/investigations/ledger-taproot-bitcoin-theft",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "BitDevs Lugano #5 (9/dez): debate sobre Crypto FUD, BIP-360, CISA, hijacks de Stratum V1 e vulnerabilidades do Core",
+        "url": "https://bitdevs.ch/2026-12-09-socratic-seminar-lugano-5",
+        "date": "2026-12-16T00:00:00.000Z"
+      }
+    ]
+  },
+  "curitiba": {
+    "id": "curitiba",
+    "source": "rss",
+    "fetchedAt": "2026-12-19T11:45:32.964Z",
+    "topics": [
+      {
+        "title": "issues do GitHub do grupo",
+        "url": "https://github.com/curitibabitdevs/curitibabitdevs.org/issues",
+        "date": "2026-11-19T00:00:00.000Z"
+      },
+      {
+        "title": "Bitcoin payments: o que falta para adoção?",
+        "url": "https://github.com/spiralxyz/bitcoin-payments",
+        "date": "2026-11-19T00:00:00.000Z"
+      },
+      {
+        "title": "Bitcoin Core corrige três vulnerabilidades",
+        "url": "https://livecoins.com.br/bitcoin-core-corrige-tres-vulnerabilidades-encontradas-por-ia-em-sua-atualizacao-mais-recente/",
+        "date": "2026-11-19T00:00:00.000Z"
+      },
+      {
+        "title": "Bitcoin Core Speeds Fixes for Easy-to-Find Bugs",
+        "url": "https://cointelegraph.com/news/bitcoin-core-changes-security-policy-as-ai-makes-bugs-easier-to-find",
+        "date": "2026-11-19T00:00:00.000Z"
+      },
+      {
+        "title": "Testnet5",
+        "url": "https://twstalker.com/ajtowns/status/2119879014919905363",
+        "date": "2026-11-19T00:00:00.000Z"
+      },
+      {
+        "title": "How Bitcoin Core Estimates Fees",
+        "url": "https://gist.github.com/luigiminardim/64f7a631ea1a4d4cf85b46da0aad26b8",
+        "date": "2026-11-19T00:00:00.000Z"
+      },
+      {
+        "title": "Cashu em uma imagem",
+        "url": "https://twstalker.com/callebtc/status/2120157071450525737",
+        "date": "2026-11-19T00:00:00.000Z"
+      },
+      {
+        "title": "Bitcoin Custody – Multi-Party Compute",
+        "url": "https://docs.cloud.google.com/multi-party-compute/bitcoin-custody",
+        "date": "2026-11-19T00:00:00.000Z"
+      },
+      {
+        "title": "Payjoin + CISA Integration",
+        "url": "https://twstalker.com/fjahr/status/2113633246097617212",
+        "date": "2026-11-19T00:00:00.000Z"
+      },
+      {
+        "title": "Electrum Server Trick Turns Fee Bumps Into Theft",
+        "url": "https://decrypt.co/381844/bitcoin-wallet-flaw-trick-users-paying-attackers",
+        "date": "2026-11-19T00:00:00.000Z"
+      },
+      {
+        "title": "Mercado Bitcoin – Incidente de segurança",
+        "url": "https://campanhas.mb.com.br/incidente-seguranca/",
+        "date": "2026-11-19T00:00:00.000Z"
+      },
+      {
+        "title": "LNbits Tells Users to Stop Servers After Attack",
+        "url": "https://www.tftc.io/lnbits-emergency-shutdown-active-attack-funds-drained",
+        "date": "2026-11-19T00:00:00.000Z"
+      },
+      {
+        "title": "Another Wave of Attacks in BTC Pay Server",
+        "url": "https://twstalker.com/BtcpayServer/status/2117020340815819262",
+        "date": "2026-11-19T00:00:00.000Z"
+      },
+      {
+        "title": "Reading Handwritten Seeds Offline on SeedSigner",
+        "url": "https://twstalker.com/pizza_bitcoiner/status/2122758868094550221",
+        "date": "2026-11-19T00:00:00.000Z"
+      },
+      {
+        "title": "Bull Bitcoin Makes Payjoin the Default for Trades",
+        "url": "https://www.bullbitcoin.com/blog/payjoin-trading",
+        "date": "2026-11-19T00:00:00.000Z"
+      }
+    ]
+  },
+  "florianopolis": {
+    "id": "florianopolis",
+    "source": "rss",
+    "fetchedAt": "2026-12-19T11:45:32.964Z",
+    "topics": [
+      {
+        "title": "Hashpool: guess the next block hash over Lightning, closest guess takes the pot",
+        "url": "https://hashpool.lorenzo.sh/",
+        "date": "2026-12-03T00:00:00.000Z"
+      },
+      {
+        "title": "Block: the state of bitcoin payments on Square, 72.3% from food and drink, median payment ~$13",
+        "url": "https://block.xyz/bitcoin/payments-report",
+        "date": "2026-12-03T00:00:00.000Z"
+      },
+      {
+        "title": "Testnet5 is live: genesis committed to mainnet block 975,744, enforces BIP54 from block 1",
+        "url": "https://groups.google.com/g/bitcoindev/c/DmFiHeo-xRw/m/YI3cpl5vAQAJ",
+        "date": "2026-12-03T00:00:00.000Z"
+      },
+      {
+        "title": "QSAVE escrows them (five draft BIPs)",
+        "url": "https://groups.google.com/g/bitcoindev/c/5G38b3JL9fA",
+        "date": "2026-12-03T00:00:00.000Z"
+      },
+      {
+        "title": "BIP54 consensus cleanup: state of the proposal, activation maybe in H2 2027",
+        "url": "https://groups.google.com/g/bitcoindev/c/TBBakeBK8_E",
+        "date": "2026-12-03T00:00:00.000Z"
+      },
+      {
+        "title": "Great Script Restoration update: five proposals forming tapleaf 0xc2",
+        "url": "https://insider.btcpp.dev/p/cisas-bips-have-been-merged-last",
+        "date": "2026-12-03T00:00:00.000Z"
+      },
+      {
+        "title": "13 EH/s hijacked from Luxor and redirected to Ocean",
+        "url": "https://insider.btcpp.dev/p/a-new-testnet-last-week-in-bitcoin",
+        "date": "2026-12-03T00:00:00.000Z"
+      },
+      {
+        "title": "Fake Electrum servers serving fake transactions to trick users into RBF",
+        "url": "https://insider.btcpp.dev/p/fake-electrum-servers-last-week-in",
+        "date": "2026-12-03T00:00:00.000Z"
+      },
+      {
+        "title": "CLN DoS via two v1 channels with the same channel_id",
+        "url": "https://delvingbitcoin.org/t/disclosure-dos-vulnerability-fixed-in-core-lightning-v26-06-8/3072",
+        "date": "2026-12-03T00:00:00.000Z"
+      },
+      {
+        "title": "Bull Bitcoin makes payjoin the default for exchange orders",
+        "url": "https://www.bullbitcoin.com/blog/payjoin-trading",
+        "date": "2026-12-03T00:00:00.000Z"
+      }
+    ]
+  },
+  "porto-alegre": {
+    "id": "porto-alegre",
+    "source": "rss",
+    "fetchedAt": "2026-12-19T11:45:32.964Z",
+    "topics": [
+      {
+        "title": "IA acha fraquezas na criptografia em uso, e governo dos EUA diz que não há ameaça imediata",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Nós de Bitcoin escritos por IA: rbitcoin 0.10 e exnode",
+        "url": "https://github.com/rbitcoin-org/rbitcoin/releases/tag/v0.10.1",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Nove desenvolvedores de Bitcoin priorizam assinaturas pós-quânticas e propõem o desenho da migração",
+        "url": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "SHRINCS vira proposta de BIP, e o BIP-360 segue em rascunho",
+        "url": "https://github.com/bitcoin/bips/pull/2407",
+        "date": "2026-12-16T00:00:00.000Z"
+      },
+      {
+        "title": "Anti-exfil vira proposta de BIP",
+        "url": "https://github.com/bitcoin/bips/pull/2411",
+        "date": "2026-12-16T00:00:00.000Z"
+      }
+    ]
+  },
+  "ribeirao-preto": {
+    "id": "ribeirao-preto",
+    "source": "rss",
+    "fetchedAt": "2026-12-19T11:45:32.964Z",
+    "topics": [
+      {
+        "title": "Bitcoiner Chad Brasileiro desenvolve mapa para reunir bitdevs do Brasil",
+        "url": "https://jaoleal.github.io/BitdevsBrasilMapa/",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "Influência dos devs do Bitcoin (Orange Dev Network)",
+        "url": "https://sorukumar.github.io/orange-dev-network/network.html",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "Sparrow 2.5.0",
+        "url": "https://github.com/sparrowwallet/sparrow/releases",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "Bisq Protocol Exploit, 11 BTC stolen",
+        "url": "https://xcancel.com/bisq_network/status/2050917431699460231",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "Meet Loupe: AI-Powered Vulnerability Scanning for Open-Source Bitcoin",
+        "url": "https://spiralbtc.substack.com/p/meet-loupe-ai-powered-vulnerability",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "BIP352 spec is wrong. Vinteum is here to fix it",
+        "url": "https://github.com/edilmedeiros/bips/pull/1",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "Cashu now accepts Onchain Bitcoin payments (next release)",
+        "url": "https://github.com/cashubtc/nuts/blob/main/30.md",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "Bitcoiner Chad da SoB desenvolve Silent Payment na Krux",
+        "url": "https://github.com/selfcustody/krux/pull/868",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "CVE-2024-52911 - Script Interpreter Remote Crash",
+        "url": "https://bitcoincore.org/en/2026/05/05/disclose-cve-2024-52911/",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "IPC-based tracing interface on Core?",
+        "url": "https://github.com/bitcoin/bitcoin/issues/35142",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "Formosa becomes officially BIP450",
+        "url": "https://github.com/bitcoin/bips/pull/2108",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "BIP proposal for UTXO set sharing over P2P network",
+        "url": "https://groups.google.com/g/bitcoindev/c/rThmyI8ZN3Q",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "TCP hole punching for Bitcoin nodes behind NATs",
+        "url": "https://delvingbitcoin.org/t/tcp-hole-punching-for-bitcoin-nodes-behind-home-nats/2497",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "Introducing Mosaic: Glock’s final piece",
+        "url": "https://www.alpenlabs.io/blog/introducing-mosaic-glocks-final-piece",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "BitVM3",
+        "url": "https://eprint.iacr.org/2026/933",
+        "date": "2026-06-08T00:00:00.000Z"
+      }
+    ]
+  },
+  "sao-carlos": {
+    "id": "sao-carlos",
+    "source": "rss",
+    "fetchedAt": "2026-12-19T11:45:32.964Z",
+    "topics": [
+      {
+        "title": "Bitcoiner Chad Brasileiro desenvolve mapa para reunir bitdevs do Brasil",
+        "url": "https://jaoleal.github.io/BitdevsBrasilMapa/",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "Influência dos devs do Bitcoin (Orange Dev Network)",
+        "url": "https://sorukumar.github.io/orange-dev-network/network.html",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "Sparrow 2.5.0",
+        "url": "https://github.com/sparrowwallet/sparrow/releases",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "Bisq Protocol Exploit, 11 BTC stolen",
+        "url": "https://xcancel.com/bisq_network/status/2050917431699460231",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "Meet Loupe: AI-Powered Vulnerability Scanning for Open-Source Bitcoin",
+        "url": "https://spiralbtc.substack.com/p/meet-loupe-ai-powered-vulnerability",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "BIP352 spec is wrong. Vinteum is here to fix it",
+        "url": "https://github.com/edilmedeiros/bips/pull/1",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "Cashu now accepts Onchain Bitcoin payments (next release)",
+        "url": "https://github.com/cashubtc/nuts/blob/main/30.md",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "Bitcoiner Chad da SoB desenvolve Silent Payment na Krux",
+        "url": "https://github.com/selfcustody/krux/pull/868",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "CVE-2024-52911 - Script Interpreter Remote Crash",
+        "url": "https://bitcoincore.org/en/2026/05/05/disclose-cve-2024-52911/",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "IPC-based tracing interface on Core?",
+        "url": "https://github.com/bitcoin/bitcoin/issues/35142",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "Formosa becomes officially BIP450",
+        "url": "https://github.com/bitcoin/bips/pull/2108",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "BIP proposal for UTXO set sharing over P2P network",
+        "url": "https://groups.google.com/g/bitcoindev/c/rThmyI8ZN3Q",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "TCP hole punching for Bitcoin nodes behind NATs",
+        "url": "https://delvingbitcoin.org/t/tcp-hole-punching-for-bitcoin-nodes-behind-home-nats/2497",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "Introducing Mosaic: Glock’s final piece",
+        "url": "https://www.alpenlabs.io/blog/introducing-mosaic-glocks-final-piece",
+        "date": "2026-06-08T00:00:00.000Z"
+      },
+      {
+        "title": "BitVM3",
+        "url": "https://eprint.iacr.org/2026/933",
+        "date": "2026-06-08T00:00:00.000Z"
+      }
+    ]
+  },
+  "sao-paulo": {
+    "id": "sao-paulo",
+    "source": "rss",
+    "fetchedAt": "2026-12-19T11:45:32.964Z",
+    "topics": [
+      {
+        "title": "Signal do BitDevs SP",
+        "url": "https://signal.group/#CjQKIKRG6Gw3huCUVV57mu8fj_uOaQl4CrBBWdDlhKvMbag_EhAX7s2tuBB4YY8c71UWepPH",
+        "date": "2026-12-17T00:00:00.000Z"
+      },
+      {
+        "title": "Sparrow: transação confirmada some da aba Transactions e o saldo aparece errado",
+        "url": "https://github.com/sparrowwallet/sparrow/issues/2158",
+        "date": "2026-12-17T00:00:00.000Z"
+      },
+      {
+        "title": "Bitcoin Core: peer podia travar o node com anúncios repetidos de transações órfãs",
+        "url": "https://bitcoincore.org/en/2026/11/20/disclose-orphan-inv-stall/",
+        "date": "2026-12-17T00:00:00.000Z"
+      },
+      {
+        "title": "Ataque usa o rebroadcast da carteira para ligar endereços ao IP do node",
+        "url": "https://delvingbitcoin.org/t/exploiting-wallet-rebroadcast-to-link-addresses-to-node-ips-and-more/3123",
+        "date": "2026-12-17T00:00:00.000Z"
+      },
+      {
+        "title": "35,6% do valor do UTXO set está em chaves ou scripts já expostos on-chain",
+        "url": "https://delvingbitcoin.org/t/how-much-btc-sits-behind-keys-or-scripts-already-on-chain-block-975-019/3088",
+        "date": "2026-12-17T00:00:00.000Z"
+      },
+      {
+        "title": "CLN: DoS permitia derrubar o node repetidamente",
+        "url": "https://delvingbitcoin.org/t/disclosure-dos-vulnerability-fixed-in-core-lightning-v26-06-8/3072",
+        "date": "2026-12-17T00:00:00.000Z"
+      },
+      {
+        "title": "LDK 0.2.9: correção de falhas que permitiam roubo de fundos por um peer malicioso",
+        "url": "https://github.com/lightningdevkit/rust-lightning/releases/tag/v0.2.9",
+        "date": "2026-12-17T00:00:00.000Z"
+      },
+      {
+        "title": "Eclair 0.14.9: correção de falha que permitia roubo de HTLCs pendentes",
+        "url": "https://github.com/ACINQ/eclair/releases/tag/v0.14.9",
+        "date": "2026-12-17T00:00:00.000Z"
+      },
+      {
+        "title": "Proposta de design para um upgrade da criptografia do Bitcoin",
+        "url": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
+        "date": "2026-12-17T00:00:00.000Z"
+      },
+      {
+        "title": "Hashcover: proposta mínima, só com P2MR e SHRINCS",
+        "url": "https://hashcover.org/",
+        "date": "2026-12-17T00:00:00.000Z"
+      },
+      {
+        "title": "BIP 360: Pay-to-Merkle-Root (P2MR)",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
+        "date": "2026-12-17T00:00:00.000Z"
+      },
+      {
+        "title": "BTCPay Server 2.5.0: remove payjoin e passa a exigir ao menos uma confirmação on-chain",
+        "url": "https://github.com/btcpayserver/btcpayserver/releases/tag/v2.5.0",
+        "date": "2026-12-17T00:00:00.000Z"
+      },
+      {
+        "title": "Floresta 0.10.0: suporte a SwiftSync",
+        "url": "https://github.com/getfloresta/Floresta/releases/tag/v0.10.0",
+        "date": "2026-12-17T00:00:00.000Z"
+      },
+      {
+        "title": "Goldfish: signer open source e stateless da Alby, que assina via câmera",
+        "url": "https://github.com/getAlby/goldfish",
+        "date": "2026-12-17T00:00:00.000Z"
+      },
+      {
+        "title": "Serecolipringo: avalie os pontos fracos do seu setup de autocustódia",
+        "url": "https://github.com/GRIFORTIS/serecolipringo",
+        "date": "2026-12-17T00:00:00.000Z"
+      }
+    ]
+  },
+  "uberlandia": {
+    "id": "uberlandia",
+    "source": "rss",
+    "fetchedAt": "2026-12-19T11:45:32.964Z",
+    "topics": [
+      {
+        "title": "Shielded Bitcoin: notas criptografadas, nullifiers públicos e provas de conhecimento zero",
+        "url": "https://www.allocinit.xyz/uploads/shielded-bitcoin.pdf",
+        "date": "2026-11-19T00:00:00.000Z"
+      },
+      {
+        "title": "BIP-138: esquema compacto de criptografia para dados de carteira que não são a seed",
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0138.md",
+        "date": "2026-11-19T00:00:00.000Z"
+      }
+    ]
+  }
+}
