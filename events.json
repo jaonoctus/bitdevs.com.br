@@ -1,0 +1,24 @@
+{
+  "belo-horizonte": {
+    "id": "belo-horizonte",
+    "fetchedAt": "2027-01-01T14:46:16.210Z",
+    "events": [
+      {
+        "title": "Seminário Socrático 32",
+        "url": "https://bhbitdevs.org/2027-01-27-socratic-seminar-32",
+        "date": "2027-01-27"
+      }
+    ]
+  },
+  "curitiba": {
+    "id": "curitiba",
+    "fetchedAt": "2027-01-01T14:46:16.210Z",
+    "events": [
+      {
+        "title": "Seminário Socrático 021",
+        "url": "https://curitibabitdevs.org/2027-01-22-socratic-seminar-021",
+        "date": "2027-01-22"
+      }
+    ]
+  }
+}
